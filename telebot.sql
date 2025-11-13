@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS telebot;
+USE telebot;
+
+CREATE TABLE IF NOT EXISTS users_list (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  user_ID BIGINT NOT NULL,
+  user_Name VARCHAR(255),
+  channel_ID BIGINT NOT NULL,
+  channel_Name VARCHAR(255),
+  exp_days INT DEFAULT 30
+);
